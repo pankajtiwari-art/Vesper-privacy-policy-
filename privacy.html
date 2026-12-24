@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Vesper Messenger</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin-top: 0;
+      color: var(--accent);
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 28px;
+      color: #e2e8f0;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">Zero Servers • End-to-End Encrypted</span>
+    <h1>Privacy Policy for Vesper</h1>
+    <p class="meta"><strong>Effective Date:</strong> December 24, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> Pankaj Tiwari</p>
+
+    <p>
+      Vesper ("we," "our," or "us") is a decentralized, peer-to-peer (P2P) encrypted messenger built with privacy as its core architecture. This Privacy Policy explains how Vesper handles information when you use our mobile application and web application.
+    </p>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>
+      Vesper operates on a <strong>100% serverless architecture</strong>. We do not operate central user databases, and we do <strong>not</strong> collect, store, or sell:
+    </p>
+    <ul>
+      <li>Phone numbers, email addresses, or government IDs.</li>
+      <li>Names, contact lists, or social graphs.</li>
+      <li>Plaintext messages, voice notes, photos, or group chat histories.</li>
+      <li>Advertising identifiers, tracking cookies, or third-party analytics.</li>
+    </ul>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>
+      Your cryptographic Session ID, 8-digit Vesper UID, 12-word recovery phrase, contacts, and message history are generated and stored <strong>exclusively on your device</strong> inside an AES-256-GCM encrypted IndexedDB vault. You retain complete control over this data and can permanently erase it at any time using the in-app <strong>Panic Wipe</strong> feature or by clearing app storage.
+    </p>
+
+    <h2>3. Peer-to-Peer &amp; Decentralized Relays</h2>
+    <p>
+      All 1-on-1 messages and group rooms are end-to-end encrypted using ECDH (P-256), HKDF-SHA256, and AES-256-GCM before leaving your device:
+    </p>
+    <ul>
+      <li><strong>Direct WebRTC:</strong> Messages travel directly between peers whenever a direct connection is established.</li>
+      <li><strong>Decentralized Relays:</strong> When peers are offline or across networks, encrypted envelopes wrapped with blinded tags and throwaway keys are routed through decentralized Nostr relays. Relays only process opaque ciphertext and cannot read message contents or identify participants.</li>
+    </ul>
+
+    <h2>4. Device Permissions We Request</h2>
+    <p>Vesper only requests device permissions necessary for core messaging features:</p>
+    <ul>
+      <li><strong>Camera:</strong> Used solely on-device to scan QR codes when adding contacts. No camera frames are recorded or transmitted to any server.</li>
+      <li><strong>Microphone:</strong> Used only when you actively record a voice note to send to a peer. Audio is encrypted before transmission.</li>
+      <li><strong>Notifications:</strong> Used to display local alerts for incoming messages. You can disable alerts or hide message previews anytime in Settings.</li>
+      <li><strong>Photos / Media Access:</strong> Used only when you explicitly select an image to compress and send in an encrypted chat.</li>
+    </ul>
+
+    <h2>5. Third-Party Services</h2>
+    <p>
+      Vesper does not integrate third-party ad networks, analytics SDKs, or push notification servers (such as Firebase Cloud Messaging). If you configure custom relay URLs in Privacy Settings, encrypted traffic is routed through those user-selected relays.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Vesper does not knowingly collect any personal information from anyone, including children under the age of 13.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app improvements. Any updates will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions or privacy concerns regarding Vesper, you can contact the developer:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> Pankaj Tiwari</li>
+      <li><strong>Email:</strong> <a href="mailto: goodknowledgeschool@gmail.com">goodknowledgeschool@gmail.com</a></li>
+      <li><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank" rel="noopener">@pankaj_tiwari.0</a></li>
+    </ul>
+  </div>
+</body>
+</html>
